@@ -6,6 +6,10 @@ Built by Jeki Sihabudin (@jekisihabudin), solo.
 
 > **Status:** the code is complete and switched to the official CoinGecko Pro API. The live deployment needs the `COINGECKO_API_KEY` environment variable set on its server host before it can fetch live data; until then it shows an honest "key not installed" state and never invents rows.
 
+## Demo video
+
+Watch a 90-second demo of the radar: [demo-video.mp4](demo/demo-video.mp4)
+
 ## What it does
 
 - Lists the newest Solana pools as they launch, newest first, with launch time, price, liquidity (reserve in USD), FDV, market cap, 1h volume, and buy/sell activity.
